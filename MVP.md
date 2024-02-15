@@ -112,7 +112,7 @@ Mun-e aims to create a robust mobile application for seamless financial transact
 ## 9. Project Team
 
 - Define roles and responsibilities for developers, architects, testers, and project managers.
-- See SDLC Section.
+- See [SDLC](https://github.com/HoseaCodes/Mune/wiki/SDLC) Section.
 
 ## 10. Legal and Compliance Considerations
 
