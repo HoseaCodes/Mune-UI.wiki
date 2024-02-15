@@ -93,8 +93,8 @@ Mun-e aims to create a robust mobile application for seamless financial transact
 
 2. **IAM Access Control:**
    - Utilize AWS IAM for fine-grained access control to AWS resources.
-- [Security Practices](https://github.com/HoseaCodes/Mune/wiki/Security-Measures)
-- [Firewalls](https://github.com/HoseaCodes/Mune/wiki/FireWalls)
+For more security info see [Security Practices](https://github.com/HoseaCodes/Mune/wiki/Security-Measures)
+For more security see [Firewalls](https://github.com/HoseaCodes/Mune/wiki/FireWalls)
 
 ## 6. Timeline and Milestones
 
