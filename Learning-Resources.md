@@ -26,3 +26,4 @@
 - [7 ways to reduce latency in your AWS AppSync API](https://aws.amazon.com/blogs/mobile/7-ways-to-reduce-latency-in-your-appsync-api/)
 - [Build real-time multi-user experiences using GraphQL on AWS Amplify](https://aws.amazon.com/blogs/mobile/build-real-time-multi-user-experiences-using-graphql-on-aws-amplify/)
 - [Authentication with AWS Amplify Flutter for Mobile, Web, and Desktop](https://aws.amazon.com/blogs/mobile/amplify-flutter-auth-web-and-desktop/)
+- [Extend Amplify backend with custom AWS resources using AWS CDK or CloudFormation](https://aws.amazon.com/blogs/mobile/extend-amplify-backend-with-custom-aws-resource-using-aws-cdk-or-cloudformation/)
