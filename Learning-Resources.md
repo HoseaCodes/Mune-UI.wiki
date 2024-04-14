@@ -17,3 +17,4 @@
 - [Access data in Amazon Timestream with AWS AppSync](https://aws.amazon.com/blogs/mobile/access-data-in-amazon-timestream-with-aws-appsync/)
 - [Introducing Merged APIs on AWS AppSync](https://aws.amazon.com/blogs/mobile/introducing-merged-apis-on-aws-appsync/)
 - [Access your private network from real mobile devices using AWS Device Farm](https://aws.amazon.com/blogs/mobile/access-your-private-network-from-real-mobile-devices-using-aws-device-farm/)
+- [Automate Testing with Authentication using AWS Amplify and Cypress](https://aws.amazon.com/blogs/mobile/continuous-integration-and-testing-aws-amplify-apps-with-cypress/)
