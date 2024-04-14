@@ -32,3 +32,4 @@
 - [Extend Amplify backend with custom AWS resources using AWS CDK or CloudFormation](https://aws.amazon.com/blogs/mobile/extend-amplify-backend-with-custom-aws-resource-using-aws-cdk-or-cloudformation/)
 - [Create an iOS tracker application with Amazon Location Service and AWS Amplify](https://aws.amazon.com/blogs/mobile/create-an-ios-tracker-application-with-amazon-location-service-and-aws-amplify/)
 - [Rapid iOS App Prototyping with Amplify Admin UI and SwiftUI](https://aws.amazon.com/blogs/mobile/rapid-ios-app-prototyping-with-amplify-admin-ui-and-swiftui/)
+- [Practical use cases for AWS AppSync Pipeline Resolvers – Part 1: Quota Management](https://aws.amazon.com/blogs/mobile/appsync-pipeline-resolvers-1/)
