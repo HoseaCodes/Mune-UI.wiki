@@ -11,3 +11,6 @@
 - [Architecture Patterns for AWS AppSync Private APIs](https://aws.amazon.com/blogs/mobile/architecture-patterns-for-aws-appsync-private-apis/)
 - [Create a GraphQL API for any existing MySQL and PostgreSQL database](https://aws.amazon.com/blogs/mobile/create-a-graphql-api-for-any-existing-mysql-and-postgresql-database/)
 - [AWS Amplify enables CloudWatch Logging Support for Swift and Android](https://aws.amazon.com/blogs/mobile/aws-amplify-cloudwatch-logger-is-now-available-for-swift-and-android/)
+- [AWS AppSync Merged APIs Best Practices: Part 1 – Cross Account Merged APIs with AWS Resource Access Manager](https://aws.amazon.com/blogs/mobile/aws-appsync-merged-apis-best-practices-part-1-cross-account-merged-apis-with-aws-resource-access-manager/)
+- [AWS AppSync Merged APIs Best Practices: Part 2 – Schema Composition](https://aws.amazon.com/blogs/mobile/aws-appsync-merged-apis-best-practices-part-2-schema-composition/)
+-  [AWS AppSync Merged APIs Best Practices: Part 3 – Security](https://aws.amazon.com/blogs/mobile/aws-appsync-merged-apis-best-practices-part-3-security/)
