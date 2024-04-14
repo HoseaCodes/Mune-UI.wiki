@@ -23,3 +23,4 @@
 - [Authenticating AWS Amplify in an Expo React Native App using Okta OIDC](https://aws.amazon.com/blogs/mobile/authenticating-aws-amplify-in-an-expo-react-native-app-using-okta-oidc/)
 - [Building Offline first applications with AWS Amplify DataStore – Part 1](https://aws.amazon.com/blogs/mobile/building-offline-first-applications-with-aws-amplify-datastore-part-1/)
 - [Building Offline first applications with AWS Amplify DataStore – Part 2](https://aws.amazon.com/blogs/mobile/building-offline-first-applications-with-aws-amplify-datastore-part-2/)
+- [7 ways to reduce latency in your AWS AppSync API](https://aws.amazon.com/blogs/mobile/7-ways-to-reduce-latency-in-your-appsync-api/)
