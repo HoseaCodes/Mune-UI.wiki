@@ -7,6 +7,9 @@
 - [What is Mobile Application Development?](https://aws.amazon.com/mobile/mobile-application-development/)
 - [Front-end web and mobile services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/mobile-services.html)
 
+## Amplify Docs
+- [Amplify Documentation for React Native](https://docs.amplify.aws/react-native/)
+
 ## AWS MVP
 - [Building Our Startup MVP – Why We Chose AWS Amplify](https://aws.amazon.com/blogs/mobile/building-our-startup-mvp-why-we-chose-aws-amplify/)
 
@@ -39,3 +42,8 @@
 - [Using Okta as an Identity Provider for GraphQL APIs with AWS AppSync](https://aws.amazon.com/blogs/mobile/appsync-okta/)
 - [Build a GraphQL API for your Amazon Aurora MySQL database using AWS AppSync and the RDS Data API](https://aws.amazon.com/blogs/mobile/build-a-graphql-api-for-your-amazon-aurora-mysql-database-using-aws-appsync-and-the-rds-data-api/)
 - [AWS AppSync offline reference architecture – powered by the Amplify DataStore](https://aws.amazon.com/blogs/mobile/aws-appsync-offline-reference-architecture/)
+- [GraphQL API Security with AWS AppSync and Amplify](https://aws.amazon.com/blogs/mobile/graphql-security-appsync-amplify/)
+- [AWS AppSync real-time reference architecture](https://aws.amazon.com/blogs/mobile/aws-appsync-real-time-reference-architecture/)
+- [Testing mobile apps across hundreds of real devices with Appium, Node.js, and AWS Device Farm](https://aws.amazon.com/blogs/mobile/testing-mobile-apps-across-hundreds-of-real-devices-with-appium-node-js-and-aws-device-farm/)
+- [Amplify adds support for multiple environments, custom resolvers, larger data models, and IAM roles including MFA](https://aws.amazon.com/blogs/mobile/amplify-adds-support-for-multiple-environments-custom-resolvers-larger-data-models-and-iam-roles-including-mfa/)
+- [AWS Mobile Hub – Build, Test, and Monitor Mobile Applications](https://aws.amazon.com/blogs/aws/aws-mobile-hub-build-test-and-monitor-mobile-applications/)
