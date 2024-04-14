@@ -7,6 +7,9 @@
 - [What is Mobile Application Development?](https://aws.amazon.com/mobile/mobile-application-development/)
 - [Front-end web and mobile services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/mobile-services.html)
 
+## GitHub Tutorials
+- [AWS Amplify Workshop React Native](https://github.com/dabit3/aws-amplify-workshop-react-native)
+
 ## Amplify Docs
 - [Amplify Documentation for React Native](https://docs.amplify.aws/react-native/)
 
