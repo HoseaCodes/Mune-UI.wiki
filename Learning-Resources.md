@@ -4,3 +4,4 @@
 - [Starter React Native Project](https://github.com/amazon-archives/aws-mobile-react-native-starter)
 - [React Native Article](https://reactnative.dev/blog/2018/03/05/AWS-app-sync)
 - [AWS Front-End Web & Mobile tools & services](https://aws.amazon.com/products/frontend-web-mobile/)
+- [What is Mobile Application Development?](https://aws.amazon.com/mobile/mobile-application-development/)
