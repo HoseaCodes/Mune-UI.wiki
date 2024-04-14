@@ -18,3 +18,4 @@
 - [Introducing Merged APIs on AWS AppSync](https://aws.amazon.com/blogs/mobile/introducing-merged-apis-on-aws-appsync/)
 - [Access your private network from real mobile devices using AWS Device Farm](https://aws.amazon.com/blogs/mobile/access-your-private-network-from-real-mobile-devices-using-aws-device-farm/)
 - [Automate Testing with Authentication using AWS Amplify and Cypress](https://aws.amazon.com/blogs/mobile/continuous-integration-and-testing-aws-amplify-apps-with-cypress/)
+- [Benchmarking your Mobile App with Rooted Android Private Devices and AWS Device Farm](https://aws.amazon.com/blogs/mobile/benchmarking-your-mobile-app-with-rooted-android-private-devices-and-aws-device-farm/)
