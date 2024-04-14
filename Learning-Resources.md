@@ -16,3 +16,4 @@
 - [AWS AppSync Merged APIs Best Practices: Part 3 – Security](https://aws.amazon.com/blogs/mobile/aws-appsync-merged-apis-best-practices-part-3-security/)
 - [Access data in Amazon Timestream with AWS AppSync](https://aws.amazon.com/blogs/mobile/access-data-in-amazon-timestream-with-aws-appsync/)
 - [Introducing Merged APIs on AWS AppSync](https://aws.amazon.com/blogs/mobile/introducing-merged-apis-on-aws-appsync/)
+- [Access your private network from real mobile devices using AWS Device Farm](https://aws.amazon.com/blogs/mobile/access-your-private-network-from-real-mobile-devices-using-aws-device-farm/)
