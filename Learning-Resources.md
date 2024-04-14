@@ -20,4 +20,4 @@
 - [Automate Testing with Authentication using AWS Amplify and Cypress](https://aws.amazon.com/blogs/mobile/continuous-integration-and-testing-aws-amplify-apps-with-cypress/)
 - [Benchmarking your Mobile App with Rooted Android Private Devices and AWS Device Farm](https://aws.amazon.com/blogs/mobile/benchmarking-your-mobile-app-with-rooted-android-private-devices-and-aws-device-farm/)
 - [Backends for Frontends Pattern](https://aws.amazon.com/blogs/mobile/backends-for-frontends-pattern/)
-- [](https://aws.amazon.com/blogs/mobile/authenticating-aws-amplify-in-an-expo-react-native-app-using-okta-oidc/)
+- [Authenticating AWS Amplify in an Expo React Native App using Okta OIDC](https://aws.amazon.com/blogs/mobile/authenticating-aws-amplify-in-an-expo-react-native-app-using-okta-oidc/)
