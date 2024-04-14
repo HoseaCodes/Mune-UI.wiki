@@ -16,6 +16,8 @@
 - [AWS Amplify Example Recipe App React Native](https://github.com/aws-samples/aws-amplify-example-recipe-app-react-native)
 - [AWS Mobile Workshop](https://github.com/enghwa/AWSMobile-Workshop)
 - [AWS Mobile Appsync Events Starter React](https://github.com/amazon-archives/aws-mobile-appsync-events-starter-react)
+- [AWS Mobile React Sample](https://github.com/amazon-archives/aws-mobile-react-sample)
+
 ## Amplify Docs
 - [Amplify Documentation for React Native](https://docs.amplify.aws/react-native/)
 
