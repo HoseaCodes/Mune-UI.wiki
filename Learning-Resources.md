@@ -10,3 +10,4 @@
 ## AWS Walkthroughs
 - [Architecture Patterns for AWS AppSync Private APIs](https://aws.amazon.com/blogs/mobile/architecture-patterns-for-aws-appsync-private-apis/)
 - [Create a GraphQL API for any existing MySQL and PostgreSQL database](https://aws.amazon.com/blogs/mobile/create-a-graphql-api-for-any-existing-mysql-and-postgresql-database/)
+- [AWS Amplify enables CloudWatch Logging Support for Swift and Android](https://aws.amazon.com/blogs/mobile/aws-amplify-cloudwatch-logger-is-now-available-for-swift-and-android/)
