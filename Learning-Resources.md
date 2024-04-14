@@ -38,3 +38,4 @@
 - [AppSync adds support for AWS WAF](https://aws.amazon.com/blogs/mobile/appsync-waf/)
 - [Using Okta as an Identity Provider for GraphQL APIs with AWS AppSync](https://aws.amazon.com/blogs/mobile/appsync-okta/)
 - [Build a GraphQL API for your Amazon Aurora MySQL database using AWS AppSync and the RDS Data API](https://aws.amazon.com/blogs/mobile/build-a-graphql-api-for-your-amazon-aurora-mysql-database-using-aws-appsync-and-the-rds-data-api/)
+- [AWS AppSync offline reference architecture – powered by the Amplify DataStore](https://aws.amazon.com/blogs/mobile/aws-appsync-offline-reference-architecture/)
