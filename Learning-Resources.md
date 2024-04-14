@@ -9,6 +9,7 @@
 
 ## GitHub Tutorials
 - [AWS Amplify Workshop React Native](https://github.com/dabit3/aws-amplify-workshop-react-native)
+- [AWS Amplify React Native Events App Workshop](https://github.com/aws-samples/aws-amplify-react-native-events-app-workshop)
 
 ## Amplify Docs
 - [Amplify Documentation for React Native](https://docs.amplify.aws/react-native/)
