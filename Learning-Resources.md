@@ -1,3 +1,4 @@
 - [AWS Well Architected Labs](https://www.wellarchitectedlabs.com/)
 - [AWS Architecture Center](https://aws.amazon.com/whitepapers/?sc_ichannel=ha&sc_icampaign=acq_awsblogsb&sc_icontent=architecture-resources&whitepapers-main.sort-by=item.additionalFields.sortDate&whitepapers-main.sort-order=desc&awsf.whitepapers-content-type=*all&awsf.whitepapers-global-methodology=*all&awsf.whitepapers-tech-category=tech-category%23mobile%7Ctech-category%23iot&awsf.whitepapers-industries=*all&awsf.whitepapers-business-category=*all&awsm.page-whitepapers-main=1)
-- [Prod level](https://aws.amazon.com/blogs/mobile/production-ready-application-built-in-three-weeks-delivers-critical-help-in-orange-county-united-way-covid-19-response/)
+- [Prod level article](https://aws.amazon.com/blogs/mobile/production-ready-application-built-in-three-weeks-delivers-critical-help-in-orange-county-united-way-covid-19-response/)
+- [Starter React Native Project](https://github.com/amazon-archives/aws-mobile-react-native-starter)
