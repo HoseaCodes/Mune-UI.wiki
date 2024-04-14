@@ -25,3 +25,4 @@
 - [Building Offline first applications with AWS Amplify DataStore – Part 2](https://aws.amazon.com/blogs/mobile/building-offline-first-applications-with-aws-amplify-datastore-part-2/)
 - [7 ways to reduce latency in your AWS AppSync API](https://aws.amazon.com/blogs/mobile/7-ways-to-reduce-latency-in-your-appsync-api/)
 - [Build real-time multi-user experiences using GraphQL on AWS Amplify](https://aws.amazon.com/blogs/mobile/build-real-time-multi-user-experiences-using-graphql-on-aws-amplify/)
+- [Authentication with AWS Amplify Flutter for Mobile, Web, and Desktop](https://aws.amazon.com/blogs/mobile/amplify-flutter-auth-web-and-desktop/)
