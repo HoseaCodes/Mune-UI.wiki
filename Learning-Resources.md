@@ -14,6 +14,7 @@
 - [AWS Mobile Analytics React Native](https://github.com/innFactory/react-native-aws-mobile-analytics)
 - [AWS Amplify Workshop React Native 2](https://github.com/ykbryan/aws-react-native-amplify-workshop)
 - [AWS Amplify Example Recipe App React Native](https://github.com/aws-samples/aws-amplify-example-recipe-app-react-native)
+- [AWS Mobile Workshop](https://github.com/enghwa/AWSMobile-Workshop)
 
 ## Amplify Docs
 - [Amplify Documentation for React Native](https://docs.amplify.aws/react-native/)
