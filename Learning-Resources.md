@@ -7,10 +7,13 @@
 - [What is Mobile Application Development?](https://aws.amazon.com/mobile/mobile-application-development/)
 - [Front-end web and mobile services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/mobile-services.html)
 
-## GitHub Tutorials
+## GitHub Tutorials/Examples
 - [AWS Amplify Workshop React Native](https://github.com/dabit3/aws-amplify-workshop-react-native)
 - [AWS Amplify React Native Events App Workshop](https://github.com/aws-samples/aws-amplify-react-native-events-app-workshop)
 - [AWS Cognito React Native](https://github.com/AirLabsTeam/react-native-aws-cognito-js)
+- [AWS Mobile Analytics React Native](https://github.com/innFactory/react-native-aws-mobile-analytics)
+- [AWS Amplify Workshop React Native 2](https://github.com/ykbryan/aws-react-native-amplify-workshop)
+- [AWS Amplify Example Recipe App React Native](https://github.com/aws-samples/aws-amplify-example-recipe-app-react-native)
 
 ## Amplify Docs
 - [Amplify Documentation for React Native](https://docs.amplify.aws/react-native/)
