@@ -7,6 +7,9 @@
 - [What is Mobile Application Development?](https://aws.amazon.com/mobile/mobile-application-development/)
 - [Front-end web and mobile services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/mobile-services.html)
 
+## AWS MVP
+- [Building Our Startup MVP – Why We Chose AWS Amplify](https://aws.amazon.com/blogs/mobile/building-our-startup-mvp-why-we-chose-aws-amplify/)
+
 ## AWS Walkthroughs
 - [Architecture Patterns for AWS AppSync Private APIs](https://aws.amazon.com/blogs/mobile/architecture-patterns-for-aws-appsync-private-apis/)
 - [Create a GraphQL API for any existing MySQL and PostgreSQL database](https://aws.amazon.com/blogs/mobile/create-a-graphql-api-for-any-existing-mysql-and-postgresql-database/)
@@ -27,3 +30,5 @@
 - [Build real-time multi-user experiences using GraphQL on AWS Amplify](https://aws.amazon.com/blogs/mobile/build-real-time-multi-user-experiences-using-graphql-on-aws-amplify/)
 - [Authentication with AWS Amplify Flutter for Mobile, Web, and Desktop](https://aws.amazon.com/blogs/mobile/amplify-flutter-auth-web-and-desktop/)
 - [Extend Amplify backend with custom AWS resources using AWS CDK or CloudFormation](https://aws.amazon.com/blogs/mobile/extend-amplify-backend-with-custom-aws-resource-using-aws-cdk-or-cloudformation/)
+- [Create an iOS tracker application with Amazon Location Service and AWS Amplify](https://aws.amazon.com/blogs/mobile/create-an-ios-tracker-application-with-amazon-location-service-and-aws-amplify/)
+- [Rapid iOS App Prototyping with Amplify Admin UI and SwiftUI](https://aws.amazon.com/blogs/mobile/rapid-ios-app-prototyping-with-amplify-admin-ui-and-swiftui/)
