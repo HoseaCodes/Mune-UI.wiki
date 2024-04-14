@@ -35,3 +35,6 @@
 - [Practical use cases for AWS AppSync Pipeline Resolvers – Part 1: Quota Management](https://aws.amazon.com/blogs/mobile/appsync-pipeline-resolvers-1/)
 - [Practical use cases for AWS AppSync Pipeline Resolvers – Part 2: Data Aggregation](https://aws.amazon.com/blogs/mobile/appsync-pipeline-resolvers-2/)
 - [Practical use cases for AWS AppSync Pipeline Resolvers – Part 3: Heterogeneous Data Sources](https://aws.amazon.com/blogs/mobile/appsync-pipeline-resolvers-3/)
+- [AppSync adds support for AWS WAF](https://aws.amazon.com/blogs/mobile/appsync-waf/)
+- [Using Okta as an Identity Provider for GraphQL APIs with AWS AppSync](https://aws.amazon.com/blogs/mobile/appsync-okta/)
+- [Build a GraphQL API for your Amazon Aurora MySQL database using AWS AppSync and the RDS Data API](https://aws.amazon.com/blogs/mobile/build-a-graphql-api-for-your-amazon-aurora-mysql-database-using-aws-appsync-and-the-rds-data-api/)
