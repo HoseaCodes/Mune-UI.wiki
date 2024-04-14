@@ -6,4 +6,7 @@
 - [AWS Front-End Web & Mobile tools & services](https://aws.amazon.com/products/frontend-web-mobile/)
 - [What is Mobile Application Development?](https://aws.amazon.com/mobile/mobile-application-development/)
 - [Front-end web and mobile services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/mobile-services.html)
+
+## AWS Walkthroughs
 - [Architecture Patterns for AWS AppSync Private APIs](https://aws.amazon.com/blogs/mobile/architecture-patterns-for-aws-appsync-private-apis/)
+- [Create a GraphQL API for any existing MySQL and PostgreSQL database](https://aws.amazon.com/blogs/mobile/create-a-graphql-api-for-any-existing-mysql-and-postgresql-database/)
