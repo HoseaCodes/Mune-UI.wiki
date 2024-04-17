@@ -19,3 +19,9 @@ Welcome to the Mune wiki!
 13. [Security Measures](https://github.com/HoseaCodes/Mune/wiki/Security-Measures)
 15. [5 Year Scaling Plan](https://github.com/HoseaCodes/Mune/wiki/5-Year-Scaling-Plan)
 16. [Learning Resources](https://github.com/HoseaCodes/Mune/wiki/Learning-Resources)
+
+## Introduction
+
+## Technology Stack
+
+A strategic decisions in technology stack, development approach, and security considerations. 
