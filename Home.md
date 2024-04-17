@@ -21,6 +21,19 @@ Welcome to the Mune wiki!
 15. [5 Year Scaling Plan](https://github.com/HoseaCodes/Mune/wiki/5-Year-Scaling-Plan)
 16. [Learning Resources](https://github.com/HoseaCodes/Mune/wiki/Learning-Resources)
 
+
+## Pharses
+* Phase 1: Planning
+  * [Technology Stack](https://github.com/HoseaCodes/Mune/wiki/Technology-Stack)
+  * [Minimum Viable Product - MVP](https://github.com/HoseaCodes/Mune/wiki/Minimum-Viable-Product-(MVP))
+  * [Software Development Lifecycle - SDLC](https://github.com/HoseaCodes/Mune/wiki/SDLC)
+  * [Scrum Team](https://github.com/HoseaCodes/Mune/wiki/Scrum-Team)
+  * [Development Strategy](https://github.com/HoseaCodes/Mune/wiki/Development-Strategy)
+  * [Online Payment Solution](https://github.com/HoseaCodes/Mune/wiki/Online-Payment-Solution)
+* Phase 2: Development
+* Phase 3: Testing, security audits, and performance optimizations
+* Phase 4: Deployment
+
 ## Introduction
 
 ## Technology Stack
