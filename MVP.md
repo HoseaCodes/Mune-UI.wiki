@@ -124,4 +124,4 @@ For more security see [Firewalls](https://github.com/HoseaCodes/Mune/wiki/FireWa
 
 ## 11. Conclusion
 
-The Financial App Platform project aims to deliver a secure, scalable, and user-friendly solution for financial transactions. The outlined scope provides a comprehensive overview of the objectives, features, architecture, timeline, and other essential aspects for successful project execution.
+The Mun-e Platform project aims to deliver a secure, scalable, and user-friendly solution for financial transactions. The outlined scope provides a comprehensive overview of the objectives, features, architecture, timeline, and other essential aspects for successful project execution.
