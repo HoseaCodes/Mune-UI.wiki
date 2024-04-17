@@ -1,5 +1,3 @@
-# Pros and Cons of Transitioning from Stripe Connect to Implementing an In-House Payment Gateway
-
 ## Pros:
 
 ### 1. **Increased Control and Customization:**
