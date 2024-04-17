@@ -5,6 +5,7 @@ Welcome to the Mune wiki!
 1. [Introduction](#introduction)
 1. [Phases](#phases)
 1. [Learning Resources](https://github.com/HoseaCodes/Mune/wiki/Learning-Resources)
+1. [References](https://github.com/HoseaCodes/Mune/wiki/Cited-Sources)
 
 ## Introduction
 
@@ -16,14 +17,15 @@ Welcome to the Mune wiki!
   * [Minimum Viable Product - MVP](https://github.com/HoseaCodes/Mune/wiki/Minimum-Viable-Product-(MVP))
   * [Software Development Lifecycle - SDLC](https://github.com/HoseaCodes/Mune/wiki/SDLC)
   * [Scrum Team](https://github.com/HoseaCodes/Mune/wiki/Scrum-Team)
-  * [Development Strategy](https://github.com/HoseaCodes/Mune/wiki/Development-Strategy)
   * [Online Payment Solution](https://github.com/HoseaCodes/Mune/wiki/Online-Payment-Solution)
   * [Feature List](https://github.com/HoseaCodes/Mune/wiki/Feature-List)
   * [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
   * [Cloud Cost Model](https://github.com/HoseaCodes/Mune/wiki/Cloud-Cost-Model)
   * [How it Works](https://github.com/HoseaCodes/Mune/wiki/How-it-Works)
 * Phase 2: Development
+  * [Development Strategy](https://github.com/HoseaCodes/Mune/wiki/Development-Strategy)
   * [App Structure](https://github.com/HoseaCodes/Mune/wiki/App-Structure)
+  * [API Design](https://github.com/HoseaCodes/Mune/wiki/API-Design)
 * Phase 3: Testing, security audits, and performance optimizations
   * [Security Measures](https://github.com/HoseaCodes/Mune/wiki/Security-Measures)
   * [Fire Walls](https://github.com/HoseaCodes/Mune/wiki/FireWalls)
