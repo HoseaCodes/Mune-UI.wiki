@@ -4,13 +4,11 @@ Welcome to the Mune wiki!
 
 1. [Introduction](#introduction)
 1. [Phases](#phases)
-1. [Feature List](https://github.com/HoseaCodes/Mune/wiki/Feature-List)
-2. [App Structure](https://github.com/HoseaCodes/Mune/wiki/App-Structure)
-3. [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
-4. [Cloud Cost Model](https://github.com/HoseaCodes/Mune/wiki/Cloud-Cost-Model)
-7. [How it Works](https://github.com/HoseaCodes/Mune/wiki/How-it-Works)
-16. [Learning Resources](https://github.com/HoseaCodes/Mune/wiki/Learning-Resources)
+1. [Learning Resources](https://github.com/HoseaCodes/Mune/wiki/Learning-Resources)
 
+## Introduction
+
+...
 
 ## Phases
 * Phase 1: Planning
@@ -20,7 +18,12 @@ Welcome to the Mune wiki!
   * [Scrum Team](https://github.com/HoseaCodes/Mune/wiki/Scrum-Team)
   * [Development Strategy](https://github.com/HoseaCodes/Mune/wiki/Development-Strategy)
   * [Online Payment Solution](https://github.com/HoseaCodes/Mune/wiki/Online-Payment-Solution)
+  * [Feature List](https://github.com/HoseaCodes/Mune/wiki/Feature-List)
+  * [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
+  * [Cloud Cost Model](https://github.com/HoseaCodes/Mune/wiki/Cloud-Cost-Model)
+  * [How it Works](https://github.com/HoseaCodes/Mune/wiki/How-it-Works)
 * Phase 2: Development
+  * [App Structure](https://github.com/HoseaCodes/Mune/wiki/App-Structure)
 * Phase 3: Testing, security audits, and performance optimizations
   * [Security Measures](https://github.com/HoseaCodes/Mune/wiki/Security-Measures)
   * [Fire Walls](https://github.com/HoseaCodes/Mune/wiki/FireWalls)
@@ -30,7 +33,6 @@ Welcome to the Mune wiki!
   * [Transition Plan From Stripe](https://github.com/HoseaCodes/Mune/wiki/Transition-Plan:-Moving-from-Stripe-Connect-to-an-In%E2%80%90House-Payment-Gateway)
   * [5 Year Scaling Plan](https://github.com/HoseaCodes/Mune/wiki/5-Year-Scaling-Plan)
 
-## Introduction
 
 ## Technology Stack
 
