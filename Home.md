@@ -7,15 +7,14 @@ Welcome to the Mune wiki!
 1. [Minimum Viable Product - MVP](https://github.com/HoseaCodes/Mune/wiki/Minimum-Viable-Product-(MVP))
 1. [Software Development Lifecycle - SDLC](https://github.com/HoseaCodes/Mune/wiki/SDLC)
 1. [Scrum Team](https://github.com/HoseaCodes/Mune/wiki/Scrum-Team)
+1. [Development Strategy](https://github.com/HoseaCodes/Mune/wiki/Development-Strategy)
 1. [Online Payment Solution](https://github.com/HoseaCodes/Mune/wiki/Online-Payment-Solution)
 1. [Security Measures](https://github.com/HoseaCodes/Mune/wiki/Security-Measures)
 1. [Fire Walls](https://github.com/HoseaCodes/Mune/wiki/FireWalls)
-
 1. [SLC](https://github.com/HoseaCodes/Mune/wiki/SLC)
 2. [App Structure](https://github.com/HoseaCodes/Mune/wiki/App-Structure)
 3. [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
 4. [Cloud Cost Model](https://github.com/HoseaCodes/Mune/wiki/Cloud-Cost-Model)
-5. [Development Strategy](https://github.com/HoseaCodes/Mune/wiki/Development-Strategy)
 7. [How it Works](https://github.com/HoseaCodes/Mune/wiki/How-it-Works)
 10. [Pros and Cons of Transitioning from Stripe](https://github.com/HoseaCodes/Mune/wiki/Pros-and-Cons-of-Transitioning-from-Stripe-Connect-to-Implementing-an-In%E2%80%90House-Payment-Gateway)
 15. [5 Year Scaling Plan](https://github.com/HoseaCodes/Mune/wiki/5-Year-Scaling-Plan)
@@ -38,6 +37,10 @@ A structured process that enables the production of high-quality, low-cost softw
 ## Scrum Team
 
 A cross-functional team with diverse skills to cover the entire development lifecycle. 
+
+## Development Strategy
+
+...
 
 ## Online Payment Solution
 
