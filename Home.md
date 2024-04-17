@@ -25,3 +25,16 @@ Welcome to the Mune wiki!
 ## Technology Stack
 
 A strategic decisions in technology stack, development approach, and security considerations. 
+
+## Minimum Viable Product - MVP
+
+A product with enough features to attract early-adopter customers and validate a product idea early in the product development cycle. 
+
+## Software Development Lifecycle - SDLC
+
+A structured process that enables the production of high-quality, low-cost software, in the shortest possible production time. The goal of the SDLC is to produce superior software that meets and exceeds all customer expectations and demands. The SDLC defines and outlines a detailed plan with stages, or phases, that each encompass their own process and deliverables. 
+
+## Scrum Team
+
+A cross-functional team with diverse skills to cover the entire development lifecycle. 
+
