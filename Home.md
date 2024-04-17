@@ -22,7 +22,7 @@ Welcome to the Mune wiki!
 16. [Learning Resources](https://github.com/HoseaCodes/Mune/wiki/Learning-Resources)
 
 
-## Pharses
+## Phases
 * Phase 1: Planning
   * [Technology Stack](https://github.com/HoseaCodes/Mune/wiki/Technology-Stack)
   * [Minimum Viable Product - MVP](https://github.com/HoseaCodes/Mune/wiki/Minimum-Viable-Product-(MVP))
