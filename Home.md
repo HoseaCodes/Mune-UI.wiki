@@ -11,7 +11,7 @@ Welcome to the Mune wiki!
 1. [Online Payment Solution](https://github.com/HoseaCodes/Mune/wiki/Online-Payment-Solution)
 1. [Security Measures](https://github.com/HoseaCodes/Mune/wiki/Security-Measures)
 1. [Fire Walls](https://github.com/HoseaCodes/Mune/wiki/FireWalls)
-1. [SLC](https://github.com/HoseaCodes/Mune/wiki/SLC)
+1. [Feature List](https://github.com/HoseaCodes/Mune/wiki/Feature-List)
 2. [App Structure](https://github.com/HoseaCodes/Mune/wiki/App-Structure)
 3. [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
 4. [Cloud Cost Model](https://github.com/HoseaCodes/Mune/wiki/Cloud-Cost-Model)
