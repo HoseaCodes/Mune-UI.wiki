@@ -1,5 +1,3 @@
-# Transition Plan: Moving from Stripe Connect to an In-House Payment Gateway
-
 Transitioning from using Stripe Connect to implementing an in-house payment gateway for the Financial App Platform requires careful planning and execution. Here's a step-by-step transition plan:
 
 ## 1. Evaluate Business Requirements
