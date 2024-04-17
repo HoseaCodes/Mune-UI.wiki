@@ -3,6 +3,7 @@ Welcome to the Mune wiki!
 ## Table of Contents
 
 1. [Introduction](#introduction)
+1. [MVP](https://github.com/HoseaCodes/Mune/wiki/MVP)
 1. [Technology Stack](https://github.com/HoseaCodes/Mune/wiki/Technology-Stack)
 2. [App Structure](https://github.com/HoseaCodes/Mune/wiki/App-Structure)
 3. [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
@@ -10,7 +11,6 @@ Welcome to the Mune wiki!
 5. [Development Strategy](https://github.com/HoseaCodes/Mune/wiki/Development-Strategy)
 6. [FireWalls](https://github.com/HoseaCodes/Mune/wiki/FireWalls)
 7. [How it Works](https://github.com/HoseaCodes/Mune/wiki/How-it-Works)
-8. [MVP](https://github.com/HoseaCodes/Mune/wiki/MVP)
 9. [Online Payment Solution](https://github.com/HoseaCodes/Mune/wiki/Online-Payment-Solution)
 10. [Pros and Cons of Transitioning from Stripe](https://github.com/HoseaCodes/Mune/wiki/Pros-and-Cons-of-Transitioning-from-Stripe-Connect-to-Implementing-an-In%E2%80%90House-Payment-Gateway)
 11. [Scrum Team](https://github.com/HoseaCodes/Mune/wiki/Scrum-Team)
