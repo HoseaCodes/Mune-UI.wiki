@@ -1,6 +1,6 @@
 # Online Payment Solution for Financial App Platform
 
-Building a robust online payment solution is crucial for the success of the Financial App Platform. Here's a comprehensive outline of the key components and features to be considered:
+Building a robust online payment solution is crucial for the success of the Mun-e Platform. Here's a comprehensive outline of the key components and features to be considered:
 
 ## 1. Payment Gateway Integration
 
