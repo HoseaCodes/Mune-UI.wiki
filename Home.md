@@ -8,15 +8,16 @@ Welcome to the Mune wiki!
 1. [Software Development Lifecycle - SDLC](https://github.com/HoseaCodes/Mune/wiki/SDLC)
 1. [Scrum Team](https://github.com/HoseaCodes/Mune/wiki/Scrum-Team)
 1. [Online Payment Solution](https://github.com/HoseaCodes/Mune/wiki/Online-Payment-Solution)
+1. [Security Measures](https://github.com/HoseaCodes/Mune/wiki/Security-Measures)
+1. [Fire Walls](https://github.com/HoseaCodes/Mune/wiki/FireWalls)
+
 1. [SLC](https://github.com/HoseaCodes/Mune/wiki/SLC)
 2. [App Structure](https://github.com/HoseaCodes/Mune/wiki/App-Structure)
 3. [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
 4. [Cloud Cost Model](https://github.com/HoseaCodes/Mune/wiki/Cloud-Cost-Model)
 5. [Development Strategy](https://github.com/HoseaCodes/Mune/wiki/Development-Strategy)
-6. [FireWalls](https://github.com/HoseaCodes/Mune/wiki/FireWalls)
 7. [How it Works](https://github.com/HoseaCodes/Mune/wiki/How-it-Works)
 10. [Pros and Cons of Transitioning from Stripe](https://github.com/HoseaCodes/Mune/wiki/Pros-and-Cons-of-Transitioning-from-Stripe-Connect-to-Implementing-an-In%E2%80%90House-Payment-Gateway)
-13. [Security Measures](https://github.com/HoseaCodes/Mune/wiki/Security-Measures)
 15. [5 Year Scaling Plan](https://github.com/HoseaCodes/Mune/wiki/5-Year-Scaling-Plan)
 16. [Learning Resources](https://github.com/HoseaCodes/Mune/wiki/Learning-Resources)
 
@@ -41,3 +42,11 @@ A cross-functional team with diverse skills to cover the entire development life
 ## Online Payment Solution
 
 A comprehensive outline of the key components and features needed for a payment solution.
+
+## Security Measures
+ 
+A comprehensive guide on implementing robust security measures.
+
+## Fire Walls
+
+A comprehensive guide on implementing firewalls for different components of the app.
