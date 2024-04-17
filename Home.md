@@ -3,6 +3,7 @@ Welcome to the Mune wiki!
 ## Table of Contents
 
 1. [Introduction](#introduction)
+1. [Technology Stack](https://github.com/HoseaCodes/Mune/wiki/Technology-Stack)
 2. [App Structure](https://github.com/HoseaCodes/Mune/wiki/App-Structure)
 3. [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
 4. [Cloud Cost Model](https://github.com/HoseaCodes/Mune/wiki/Cloud-Cost-Model)
