@@ -22,6 +22,7 @@ Welcome to the Mune wiki!
   * [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
   * [Cloud Cost Model](https://github.com/HoseaCodes/Mune/wiki/Cloud-Cost-Model)
   * [How it Works](https://github.com/HoseaCodes/Mune/wiki/How-it-Works)
+  * [Architecture](https://github.com/HoseaCodes/Mune/wiki/High%E2%80%90Level-Architecture-Diagram)
 * Phase 2: Development
   * [Database Design](https://github.com/HoseaCodes/Mune/wiki/Database-Design)
   * [Development Strategy](https://github.com/HoseaCodes/Mune/wiki/Development-Strategy)
