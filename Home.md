@@ -16,7 +16,7 @@ Welcome to the Mune wiki!
 3. [Cloud Breakdown](https://github.com/HoseaCodes/Mune/wiki/Cloud-Breakdown)
 4. [Cloud Cost Model](https://github.com/HoseaCodes/Mune/wiki/Cloud-Cost-Model)
 7. [How it Works](https://github.com/HoseaCodes/Mune/wiki/How-it-Works)
-10. [Pros & Cons Leaving Stripe](https://github.com/HoseaCodes/Mune/wiki/Pros-and-Cons-of-Transitioning-from-Stripe-Connect-to-Implementing-an-In%E2%80%90House-Payment-Gateway)
+10. [Pros & Cons of leaving Stripe](https://github.com/HoseaCodes/Mune/wiki/Pros-and-Cons-of-Transitioning-from-Stripe-Connect-to-Implementing-an-In%E2%80%90House-Payment-Gateway)
 15. [5 Year Scaling Plan](https://github.com/HoseaCodes/Mune/wiki/5-Year-Scaling-Plan)
 16. [Learning Resources](https://github.com/HoseaCodes/Mune/wiki/Learning-Resources)
 
