@@ -3,8 +3,8 @@ Welcome to the Mune wiki!
 ## Table of Contents
 
 1. [Introduction](#introduction)
-1. [Minimum Viable Product - MVP](https://github.com/HoseaCodes/Mune/wiki/Minimum-Viable-Product-(MVP))
 1. [Technology Stack](https://github.com/HoseaCodes/Mune/wiki/Technology-Stack)
+1. [Minimum Viable Product - MVP](https://github.com/HoseaCodes/Mune/wiki/Minimum-Viable-Product-(MVP))
 1. [Software Development Lifecycle - SDLC](https://github.com/HoseaCodes/Mune/wiki/SDLC)
 1. [SLC](https://github.com/HoseaCodes/Mune/wiki/SLC)
 2. [App Structure](https://github.com/HoseaCodes/Mune/wiki/App-Structure)
