@@ -2,6 +2,15 @@ Designing an architecture for a React Native budget app on AWS involves consider
 
 ### Frontend:
 
+Platforms: iOS and Android
+
+Codebase: Shared React Native codebase for both platforms
+
+Build Tools: Fastlane, Gradle (Android), Xcode (iOS)
+
+CI/CD: CircleCI or TravisCI
+
+
 1. **Amazon S3:**
    - Host the React Native app's static assets (JavaScript bundles, images, etc.) on S3.
    - Enable versioning for assets.
