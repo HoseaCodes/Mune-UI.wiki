@@ -1,6 +1,26 @@
-Designing an architecture for a React Native budget app on AWS involves considering various services to ensure scalability, reliability, and security. Here's a high-level architecture using AWS best practices:
+```text
+------------------------------------------------------------
+|                    React Native App (iOS/Android)        |
+|----------------------------------------------------------|
+|                            |                             |
+|                            V                             |
+|                API Gateway (AWS API Gateway)             |
+|                            |                             |
+|                            V                             |
+|                Lambda Functions / ECS Services           |
+|                  (Business Logic, APIs)                  |
+|                            |                             |
+|----------------------------|----------------------------|
+|           |                |                 |           |
+|           V                V                 V           |
+|        RDS / Aurora     DynamoDB          S3            |
+|        (SQL Database)   (NoSQL Database)  (Storage)     |
+|                                                         |
+------------------------------------------------------------
 
-### Frontend:
+```
+
+Designing an architecture for a React Native budget app on AWS involves considering various services to ensure scalability, reliability, and security. Here's a high-level architecture using AWS best practices:
 
 Platforms: iOS and Android
 
@@ -10,6 +30,7 @@ Build Tools: Fastlane, Gradle (Android), Xcode (iOS)
 
 CI/CD: CircleCI or TravisCI
 
+### Frontend:
 
 1. **Amazon S3:**
    - Host the React Native app's static assets (JavaScript bundles, images, etc.) on S3.
