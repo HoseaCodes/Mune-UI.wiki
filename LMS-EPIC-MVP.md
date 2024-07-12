@@ -74,6 +74,34 @@ The folder structure remains the same as before for the frontend:
 ```
 
 
+### CRUD Functionality with AWS Lambda and DynamoDB
+
+1. **Set Up DynamoDB Tables**:
+   - Create tables for Users, Courses, Chapters, and StudentCourseHistory.
+
+2. **Create Lambda Functions**:
+   - Create Lambda functions for each CRUD operation.
+
+3. **Configure API Gateway**:
+   - Set up REST APIs with routes pointing to Lambda functions.
+
+4. **Deploy Infrastructure with Terraform**:
+   - Write Terraform scripts to deploy DynamoDB tables, Lambda functions, and API Gateway.
+
+### Frontend Components
+
+1. **Authentication Components**:
+   - `Login.js` and `Register.js` for handling user authentication.
+
+2. **Course Management Components**:
+   - `CourseList.js`, `CourseDetail.js`, and `CourseForm.js` for viewing and managing courses.
+
+3. **Chapter Management Components**:
+   - `ChapterList.js`, `ChapterDetail.js`, and `ChapterForm.js` for viewing and managing chapters.
+
+4. **Profile Management**:
+   - `Profile.js` for handling user profile updates.
+
 ### Features Breakdown
 
 #### Authentication (Login, Logout, etc.)
