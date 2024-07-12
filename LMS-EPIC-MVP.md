@@ -266,7 +266,7 @@ export default CourseForm;
 
 ### [Data Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Data-Architecture-Overview)
 
-## [Security Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Security-Architecture)
+### [Security Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Security-Architecture)
 
 ## Conclusion
 
