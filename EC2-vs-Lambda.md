@@ -76,6 +76,8 @@ A high-traffic comparison scenario similar to Udemy.
 **Total Estimated Monthly Cost for AWS Lambda with API Gateway:** 
 \( 20 + 833.50 + 350 + 921.60 = \$2125.10 \)
 
+https://calculator.aws/#/estimate?id=19f2bbb2b6424a3ad0e3028f1b2cb3dbd7503bbc
+
 ### EC2 with Node.js Backend
 **Cost Breakdown:**
 1. **EC2 Instances:**
