@@ -274,6 +274,8 @@ export default CourseForm;
 
 ### [Security Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Security-Architecture)
 
+### [Scalability & Performance](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Scalability-and-Performance-Plan)
+
 ## Conclusion
 
 This architecture leverages AWS services to ensure scalability, security, and ease of maintenance. By using serverless technologies like AWS Lambda and DynamoDB, you can achieve a highly scalable and cost-effective solution. Containerization with Docker ensures consistent deployment across different environments. The CI/CD pipeline automates the deployment process, enabling continuous delivery of new features and updates.
