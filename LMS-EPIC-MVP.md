@@ -6,7 +6,7 @@
 - **Database**: AWS DynamoDB
 - **Authentication**: AWS Cognito
 - **CI/CD**: GitHub Actions, Terraform
-- **Hosting**: AWS S3, AWS CloudFront
+- **Hosting**: 
 
 ### Frontend
 - **React**: For building the user interface.
@@ -27,6 +27,52 @@
 - **Docker**: For containerization.
 - **Terraform**: For infrastructure management.
 - **CI/CD Pipeline**: Using AWS CodePipeline or GitHub Actions for continuous integration and deployment.
+
+### Folder Structure
+
+The folder structure remains the same as before for the frontend:
+
+```
+/src
+  /api
+    - api.js
+  /components
+    - Auth
+      - Login.js
+      - Register.js
+    - Courses
+      - CourseList.js
+      - CourseDetail.js
+      - CourseForm.js
+    - Chapters
+      - ChapterList.js
+      - ChapterDetail.js
+      - ChapterForm.js
+    - Profile
+      - Profile.js
+  /contexts
+    - AuthContext.js
+  /hooks
+    - useAuth.js
+    - useCourses.js
+    - useChapters.js
+  /pages
+    - Home.js
+    - Login.js
+    - Register.js
+    - Dashboard.js
+    - Profile.js
+    - Course.js
+    - Chapter.js
+  /styles
+    - tailwind.css
+  /utils
+    - helpers.js
+    - constants.js
+  - App.js
+  - index.js
+```
+
 
 ### Features Breakdown
 
@@ -88,51 +134,7 @@
 8. **CI/CD Pipeline**
    - AWS CodePipeline or GitHub Actions for automating the build, test, and deployment processes.
 
-## Example Terraform Script
 
-Here's an example Terraform script to create an S3 bucket and DynamoDB table:
-
-```hcl
-provider "aws" {
-  region = "us-west-2"
-}
-
-resource "aws_s3_bucket" "lms_bucket" {
-  bucket = "my-lms-app-bucket"
-  acl    = "public-read"
-
-  website {
-    index_document = "index.html"
-    error_document = "error.html"
-  }
-}
-
-resource "aws_dynamodb_table" "courses" {
-  name           = "courses"
-  billing_mode   = "PAY_PER_REQUEST"
-  hash_key       = "course_id"
-
-  attribute {
-    name = "course_id"
-    type = "S"
-  }
-
-  attribute {
-    name = "title"
-    type = "S"
-  }
-
-  attribute {
-    name = "instructor_id"
-    type = "S"
-  }
-
-  tags = {
-    Name        = "courses-table"
-    Environment = "production"
-  }
-}
-```
 
 ## CI/CD Pipeline Example
 
