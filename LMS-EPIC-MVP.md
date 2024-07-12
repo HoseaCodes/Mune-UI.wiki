@@ -179,20 +179,20 @@ export default CourseForm;
 
 #### CRUD Functionality
 1. **User Registration**
-   - Frontend: React forms for user registration.
-   - Backend: AWS Lambda functions triggered via API Gateway to interact with DynamoDB for storing user data.
+   - Frontend: React forms for user registration. User submits registration/login form.
+   - Backend: AWS Lambda functions triggered via API Gateway. Then stores user profile upon successful registration to DynamoDB.
    
 2. **Profile Management**
    - Frontend: React components for viewing and editing profiles.
    - Backend: AWS Lambda functions to handle profile updates.
 
 3. **Course Management**
-   - Frontend: React components for creating, reading, updating, and deleting courses.
+   - Frontend: React components for creating, reading, updating, and deleting courses. Admin submits course creation/update form.
    - Backend: AWS Lambda functions for course CRUD operations, storing course data in DynamoDB.
 
 4. **Student Interaction**
-   - Frontend: React components for course viewing and interaction.
-   - Backend: AWS Lambda functions to track student interactions and store history in DynamoDB.
+   - Frontend: React components for course viewing and interaction. Student requests access to premium content.
+   - Backend: AWS Lambda functions to checks user’s subscription status and grants access. Also to track student interactions and store history in DynamoDB.
 
 #### Course Viewing and Paywall
 - **Free Course Viewing**: Accessible to all authenticated users.
