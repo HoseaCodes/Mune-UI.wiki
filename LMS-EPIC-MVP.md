@@ -102,6 +102,52 @@ The folder structure remains the same as before for the frontend:
 4. **Profile Management**:
    - `Profile.js` for handling user profile updates.
 
+### Example Course Form Component
+
+```javascript
+// src/components/Courses/CourseForm.js
+import { useState } from 'react';
+import { useAuth } from '../../contexts/AuthContext';
+import { createCourse } from '../../api/api';
+
+const CourseForm = () => {
+    const { user } = useAuth();
+    const [title, setTitle] = useState('');
+    const [description, setDescription] = useState('');
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        try {
+            await createCourse({ title, description, author: user.username });
+            setTitle('');
+            setDescription('');
+        } catch (error) {
+            console.error("Error creating course", error);
+        }
+    };
+
+    return (
+        <form onSubmit={handleSubmit}>
+            <input
+                type="text"
+                value={title}
+                onChange={(e) => setTitle(e.target.value)}
+                placeholder="Course Title"
+                required
+            />
+            <textarea
+                value={description}
+                onChange={(e) => setDescription(e.target.value)}
+                placeholder="Course Description"
+                required
+            />
+            <button type="submit">Create Course</button>
+        </form>
+    );
+};
+
+export default CourseForm;
+```
 ### Features Breakdown
 
 #### Authentication (Login, Logout, etc.)
