@@ -300,6 +300,7 @@ jobs:
 3. **Regular Audits:**
    - Perform regular security audits and vulnerability scans.
 
+[See setup instructions here](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-EPIC-Setup)
 
 ## Conclusion
 
