@@ -268,6 +268,8 @@ export default CourseForm;
 
 ### [Data Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Data-Architecture-Overview)
 
+### [Monitoring & Logging](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Monitoring-and-Logging-Plan)
+
 ### [Security Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Security-Architecture)
 
 ## Conclusion
