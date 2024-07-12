@@ -101,6 +101,8 @@ A high-traffic comparison scenario similar to Udemy.
 **Total Estimated Monthly Cost for EC2 with Node.js Backend:**
 \( 691.20 + 18 + 100 + 921.60 = \$1730.80 \)
 
+https://calculator.aws/#/estimate?id=eeb38c7fa3185895c6060cfe3bfc99aa3e2353d0
+
 #### Conclusion
 **AWS Lambda with API Gateway:** \( \$2125.10 \) per month
 **EC2 with Node.js Backend:** \( \$1730.80 \) per month
