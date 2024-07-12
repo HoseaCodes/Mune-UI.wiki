@@ -1,0 +1,108 @@
+
+### Components and Features
+
+1. **Authentication (Auth)**:
+   - **AWS Cognito**: Handles user registration, login, logout, password management, and user pools.
+
+2. **Course Management**:
+   - **Create a Course**: Full CRUD functionality using AWS Lambda and DynamoDB.
+   - **Create Course Chapters**: Full CRUD functionality for managing chapters within courses.
+
+3. **Student Interaction**:
+   - **Course Viewing**: Allow students to view free courses and access premium courses behind a paywall.
+   - **Student History**: Track the history of courses taken and paid for by students.
+
+4. **Admin Features**:
+   - **Full CRUD**: Admins can manage courses, chapters, and assign students to courses.
+
+### Detailed Data Architecture
+
+#### 1. User Authentication and Management
+- **AWS Cognito**:
+  - **User Pools**: Store and manage user profiles and authentication.
+  - **Identity Pools**: Provide temporary AWS credentials to access other AWS services.
+
+#### 2. DynamoDB Tables
+1. **Users Table**:
+   - **Attributes**: `UserId (PK)`, `Username`, `Email`, `PasswordHash`, `CreatedAt`, `UpdatedAt`, `ProfileData (JSON)`
+
+2. **Courses Table**:
+   - **Attributes**: `CourseId (PK)`, `Title`, `Description`, `Price`, `CreatedBy`, `CreatedAt`, `UpdatedAt`, `Chapters (JSON)`
+
+3. **Chapters Table**:
+   - **Attributes**: `ChapterId (PK)`, `CourseId (SK)`, `Title`, `Content`, `CreatedAt`, `UpdatedAt`
+
+4. **StudentCourses Table**:
+   - **Attributes**: `StudentId (PK)`, `CourseId (SK)`, `Status (Free/Paid)`, `StartDate`, `EndDate`
+
+5. **CourseHistory Table**:
+   - **Attributes**: `HistoryId (PK)`, `StudentId`, `CourseId`, `CompletedAt`, `ProgressData (JSON)`
+
+#### 3. AWS Lambda Functions
+1. **Auth Functions**:
+   - `registerUser`
+   - `loginUser`
+   - `logoutUser`
+   - `getUserProfile`
+   - `updateUserProfile`
+
+2. **Course Functions**:
+   - `createCourse`
+   - `getCourse`
+   - `updateCourse`
+   - `deleteCourse`
+
+3. **Chapter Functions**:
+   - `createChapter`
+   - `getChapter`
+   - `updateChapter`
+   - `deleteChapter`
+
+4. **Student Interaction Functions**:
+   - `viewCourse`
+   - `payForCourse`
+   - `getStudentCourses`
+   - `getCourseHistory`
+
+5. **Admin Functions**:
+   - `assignStudentToCourse`
+   - `getAllCourses`
+   - `getAllStudents`
+
+#### 4. API Gateway
+- **Endpoints**:
+  - `/auth/*`: Routes for authentication (login, logout, registration)
+  - `/courses/*`: Routes for course CRUD operations
+  - `/chapters/*`: Routes for chapter CRUD operations
+  - `/students/*`: Routes for student interaction and history
+  - `/admin/*`: Routes for admin-specific operations
+
+#### 5. AWS S3
+- **Buckets**:
+  - `course-materials`: Store course-related media and files.
+
+### Data Flow
+
+1. **User Registration/Login**:
+   - User registers or logs in via the React frontend.
+   - Requests are handled by AWS Cognito.
+   - Upon successful login, Cognito issues JWT tokens for session management.
+
+2. **Course and Chapter Management**:
+   - Admins create, read, update, or delete courses and chapters via the React frontend.
+   - Requests are routed through API Gateway to the respective Lambda functions.
+   - Lambda functions interact with DynamoDB to perform the necessary CRUD operations.
+
+3. **Student Interaction**:
+   - Students view or pay for courses via the React frontend.
+   - Requests are routed through API Gateway to the respective Lambda functions.
+   - Lambda functions interact with DynamoDB to update student course status and history.
+
+4. **Admin Operations**:
+   - Admins manage student assignments and course data via the React frontend.
+   - Requests are routed through API Gateway to the respective Lambda functions.
+   - Lambda functions interact with DynamoDB to perform the necessary CRUD operations.
+
+5. **File Storage**:
+   - Course materials and media files are uploaded to AWS S3.
+   - S3 URLs are stored in the respective DynamoDB tables for easy access.
