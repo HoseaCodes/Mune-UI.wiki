@@ -223,7 +223,10 @@ export default CourseForm;
 8. **CI/CD Pipeline**
    - AWS CodePipeline or GitHub Actions for automating the build, test, and deployment processes.
 
+### Devs
 [See setup instructions here](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-EPIC-Setup)
+
+### [Data Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Data-Architecture-Overview)
 
 ## Conclusion
 
