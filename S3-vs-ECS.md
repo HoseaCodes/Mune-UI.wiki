@@ -1,4 +1,31 @@
-To compare the costs of using S3 and CloudFront versus ECS for a high-traffic scenario similar to Udemy, let's break down the expected costs for each setup. We'll make some assumptions about traffic, data transfer, and resource usage.
+In general, deploying a React application using Amazon S3 and CloudFront is more cost-efficient than using ECS (Elastic Container Service). Here's a comparison to illustrate the differences:
+
+### S3 and CloudFront Deployment
+- **Cost**: 
+  - S3 charges are based on the amount of storage used and the data transferred out.
+  - CloudFront charges are based on data transfer and requests.
+  - Typically, for a static React app, these costs are relatively low.
+- **Maintenance**: 
+  - Minimal maintenance required.
+  - No need to manage servers or containers.
+- **Scalability**: 
+  - High scalability with built-in redundancy and availability.
+
+### ECS Deployment
+- **Cost**: 
+  - ECS charges for the underlying EC2 instances (or Fargate tasks) and any associated resources (like load balancers, networking, etc.).
+  - Typically higher than S3 and CloudFront because you are paying for compute resources, not just storage and transfer.
+- **Maintenance**: 
+  - Requires managing the containerized application, including updates and scaling.
+  - More complex setup and management compared to S3 and CloudFront.
+- **Scalability**: 
+  - Flexible but requires configuration and management.
+
+### When to Choose Each Option
+- **S3 and CloudFront**: Ideal for static sites or applications where the frontend is served as static files (HTML, CSS, JS). It's cost-effective, easy to set up, and requires minimal maintenance.
+- **ECS**: Suitable for more complex applications that require backend processing, dynamic content, or more control over the server environment. This includes applications that need to run server-side logic, APIs, or microservices.
+
+For a typical static React application, S3 and CloudFront would be the most cost-efficient and simplest option.
 
 ### Assumptions:
 - **Traffic**: 10 million page views per month.
