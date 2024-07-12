@@ -280,7 +280,7 @@ jobs:
    - Use Actions for building Docker images.
    - Deploy to ECS using Actions.
 
-### 7. Monitoring and Logging
+### Monitoring and Logging
 
 1. **Set Up CloudWatch:**
    - Use CloudWatch for monitoring and logging your application.
@@ -289,7 +289,7 @@ jobs:
 2. **Use AWS X-Ray:**
    - Integrate AWS X-Ray for tracing and debugging.
 
-### 8. Security Best Practices
+### Security Best Practices
 
 1. **Use IAM Roles:**
    - Assign least privilege IAM roles to your services.
