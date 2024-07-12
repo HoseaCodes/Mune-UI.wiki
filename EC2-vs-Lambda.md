@@ -30,6 +30,8 @@ Assuming 20 AWS Lambda functions with moderate traffic (e.g., 1 million requests
 - API Gateway Requests: \( 3.50 \text{ USD} \times 1 \text{ million requests} = 3.50 \text{ USD} \)
 - **Total Estimated Monthly Cost:** \( 0.20 + 3.334 + 3.50 = 7.034 \text{ USD} \)
 
+https://calculator.aws/#/estimate?id=cd2b744fb321dcf905d069bb8100c10f1d3aea1a
+
 **EC2 t3.medium:**
 - On-Demand Cost: \( \text{Approx. } 0.0416 \text{ USD/hour} \times 24 \text{ hours/day} \times 30 \text{ days/month} = 29.95 \text{ USD} \)
 - Storage (EBS): \( \text{Approx. } 0.10 \text{ USD/GB/month} \) for a small volume.
