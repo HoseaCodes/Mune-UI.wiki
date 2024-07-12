@@ -164,3 +164,11 @@
 5. **File Storage**:
    - Course materials and media files are uploaded to AWS S3.
    - S3 URLs are stored in the respective DynamoDB tables for easy access.
+
+
+### Notes
+
+- Ensure proper IAM roles and policies for secure access to AWS services.
+- Implement validation and error handling in Lambda functions.
+- Use CloudWatch for logging and monitoring.
+- Consider using AWS AppSync for real-time data synchronization if needed.
