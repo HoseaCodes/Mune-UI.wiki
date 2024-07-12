@@ -264,6 +264,8 @@ export default CourseForm;
 ### Devs
 [See setup instructions here](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-EPIC-Setup)
 
+### [API Design](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-API-Design)
+
 ### [Data Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Data-Architecture-Overview)
 
 ### [Security Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Security-Architecture)
