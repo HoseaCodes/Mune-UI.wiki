@@ -162,6 +162,7 @@ const CourseForm = () => {
 
 export default CourseForm;
 ```
+
 ### Features Breakdown
 
 #### Authentication (Login, Logout, etc.)
@@ -266,6 +267,39 @@ jobs:
         AWS_REGION: 'us-west-2'
         SOURCE_DIR: 'build'
 ```
+
+
+### Deploying on AWS
+
+1. **Set Up AWS ECS:**
+   - Create a new ECS cluster.
+   - Define a task definition using your Docker image.
+
+2. **CI/CD with GitHub Actions:**
+   - Set up GitHub Actions to automate the build and deployment process.
+   - Use Actions for building Docker images.
+   - Deploy to ECS using Actions.
+
+### 7. Monitoring and Logging
+
+1. **Set Up CloudWatch:**
+   - Use CloudWatch for monitoring and logging your application.
+   - Set up alarms for critical metrics.
+
+2. **Use AWS X-Ray:**
+   - Integrate AWS X-Ray for tracing and debugging.
+
+### 8. Security Best Practices
+
+1. **Use IAM Roles:**
+   - Assign least privilege IAM roles to your services.
+
+2. **Encrypt Data:**
+   - Use AWS KMS to encrypt sensitive data.
+
+3. **Regular Audits:**
+   - Perform regular security audits and vulnerability scans.
+
 
 ## Conclusion
 
