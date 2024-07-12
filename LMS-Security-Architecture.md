@@ -49,10 +49,6 @@
 #### Compliance and Governance
 - **GDPR Compliance**: Implement data protection measures and consent management.
 
-Certainly! Here's a detailed elaboration on data protection measures, consent management, secure handling of payment transactions, and policies for data retention and deletion within the context of a Learning Management System (LMS) web application built using AWS services.
-
-### Data Protection Measures and Consent Management
-
 #### Data Protection Measures
 1. **Encryption**: 
    - **In Transit**: Use HTTPS/TLS to encrypt data transmitted between clients and servers.
