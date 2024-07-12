@@ -28,6 +28,14 @@
 - **Terraform**: For infrastructure management.
 - **CI/CD Pipeline**: Using AWS CodePipeline or GitHub Actions for continuous integration and deployment.
 
+### CI/CD with Terraform
+
+1. **Define Resources**:
+   - Define resources for DynamoDB tables, Lambda functions, and API Gateway in Terraform.
+
+2. **Deploy Infrastructure**:
+   - Use Terraform to deploy and manage infrastructure as code.
+
 ### Folder Structure
 
 The folder structure remains the same as before for the frontend:
