@@ -24,19 +24,77 @@
 
 #### 2. DynamoDB Tables
 1. **Users Table**:
-   - **Attributes**: `UserId (PK)`, `Username`, `Email`, `PasswordHash`, `CreatedAt`, `UpdatedAt`, `ProfileData (JSON)`
-
+   - **Attributes**: `UserId (PK)`, `Username`, `Email`, `PasswordHash`, `Role`, `CreatedAt`, `UpdatedAt`, `ProfileData (JSON)`
+   ```json
+   {
+     "UserID": "STRING (Partition Key)",
+     "Username": "STRING",
+     "Email": "STRING",
+     "PasswordHash": "STRING",
+     "Role": "STRING (Admin/Student)",
+     "CreatedAt": "TIMESTAMP",
+     "UpdatedAt": "TIMESTAMP",
+     "Profile": "JSON"
+   }
+   ```
 2. **Courses Table**:
-   - **Attributes**: `CourseId (PK)`, `Title`, `Description`, `Price`, `CreatedBy`, `CreatedAt`, `UpdatedAt`, `Chapters (JSON)`
+   - **Attributes**: `CourseId (PK)`, `Title`, `Description`, `Price`, `CreatedBy`, `CreatedAt`, `UpdatedAt`, `IsPremium`, `Chapters (JSON)`
+   ```json
+   {
+     "CourseID": "STRING (Partition Key)",
+     "Title": "STRING",
+     "Description": "STRING",
+     "Price": "STRING",
+     "CreatedAt": "TIMESTAMP",
+     "UpdatedAt": "TIMESTAMP",
+     "IsPremium": "BOOLEAN",
+     "Chapters": "JSON"
+   }
+   ```
 
 3. **Chapters Table**:
    - **Attributes**: `ChapterId (PK)`, `CourseId (SK)`, `Title`, `Content`, `CreatedAt`, `UpdatedAt`
+   ```json
+   {
+     "ChapterID": "STRING (Partition Key)",
+     "CourseID": "STRING (Sort Key)",
+     "Title": "STRING",
+     "Content": "STRING",
+     "CreatedAt": "TIMESTAMP",
+     "UpdatedAt": "TIMESTAMP"
+   }
+   ```
 
 4. **StudentCourses Table**:
-   - **Attributes**: `StudentId (PK)`, `CourseId (SK)`, `Status (Free/Paid)`, `StartDate`, `EndDate`
+   - **Attributes**: `StudentId (PK)`, `UserID (SK)`, `CourseId (SK)`, `ChapterID (SK)`, `Status (Free/Paid)`, `Action`, `StartDate`, `EndDate`
+   ```json
+   {
+     "StudentId": "STRING (Partition Key)",
+     "UserID": "STRING",
+     "CourseID": "STRING",
+     "ChapterID": "STRING",
+     "Status": "STRING",
+     "Action": "STRING (Viewed/Completed)",
+     "StartDate": "TIMESTAMP",
+     "EndDate": "TIMESTAMP",
+   }
+   ```
 
 5. **CourseHistory Table**:
-   - **Attributes**: `HistoryId (PK)`, `StudentId`, `CourseId`, `CompletedAt`, `ProgressData (JSON)`
+   - **Attributes**: `HistoryId (PK)`, `StudentId (SK)`, `CourseId (SK)`, `Title`, `Content`, `CreatedAt`, `UpdatedAt`, `CompletedAt`, `ProgressData (JSON)`
+   ```json
+   {
+     "HistoryId": "STRING (Partition Key)",
+     "StudentId": "STRING (Sort Key)",
+     "CourseID": "STRING (Sort Key)",
+     "Title": "STRING",
+     "Content": "STRING",
+     "CreatedAt": "TIMESTAMP",
+     "UpdatedAt": "TIMESTAMP",
+     "CompletedAt": "TIMESTAMP",
+     "ProgressData": "JSON"
+   }
+   ```
 
 #### 3. AWS Lambda Functions
 1. **Auth Functions**:
