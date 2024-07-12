@@ -270,6 +270,8 @@ export default CourseForm;
 
 ### [Monitoring & Logging](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Monitoring-and-Logging-Plan)
 
+### [Reliability & Fault Tolerance](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Reliability-and-Fault-Tolerance-Plan)
+
 ### [Security Architecture Overview](https://github.com/HoseaCodes/Mune-UI/wiki/LMS-Security-Architecture)
 
 ## Conclusion
