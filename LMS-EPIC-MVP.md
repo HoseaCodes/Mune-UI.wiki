@@ -1,4 +1,6 @@
-### Architecture Overview
+## Architecture Overview
+
+### High-Level Architecture
 
 1. **Frontend**: React.js for the user interface.
 2. **Authentication**: AWS Cognito for user authentication and authorization.
@@ -6,7 +8,9 @@
 4. **CI/CD**: Terraform for infrastructure as code, ensuring repeatable and consistent deployments.
 5. **Hosting**: 
 
-### Tech Stack
+### Detailed Architecture
+
+#### Tech Stack
 - **Frontend**: React.js, Tailwind CSS
 - **Backend**: AWS Lambda, AWS API Gateway
 - **Database**: AWS DynamoDB
@@ -14,7 +18,7 @@
 - **CI/CD**: GitHub Actions, Terraform
 - **Hosting**: 
 
-### Frontend
+#### Frontend
 - **React**: For building the user interface.
 - **Tailwind CSS**: For styling the application.
 - **Authentication**: AWS Cognito for user authentication and authorization.
@@ -22,25 +26,30 @@
 - **Webpack/Babel**: For module bundling and transpilation.
 - **Docker**: To containerize the React app for consistent deployment.
 
-### Backend
+#### Backend
 - **AWS Lambda**: For serverless functions handling the business logic.
 - **AWS API Gateway**: To expose RESTful APIs for the frontend to interact with backend services.
 - **AWS DynamoDB**: For a highly scalable NoSQL database to store application data.
 - **AWS Cognito**: For authentication and authorization.
 - **Terraform**: For infrastructure as code (IaC) to manage AWS resources.
+- **Database (AWS DynamoDB)**
+   - Store user profiles, courses, chapters, student interactions, and history.
+   - Design DynamoDB tables with appropriate partition keys and secondary indexes for efficient querying.
+- **Storage (AWS S3)**
+   - Store course media files (videos, documents).
 
-### DevOps
+#### DevOps
 - **Docker**: For containerization.
 - **Terraform**: For infrastructure management.
 - **CI/CD Pipeline**: Using AWS CodePipeline or GitHub Actions for continuous integration and deployment.
 
-### CI/CD with Terraform
+#### CI/CD with Terraform
 
-1. **Define Resources**:
+- **Define Resources**:
    - Define resources for DynamoDB tables, Lambda functions, and API Gateway in Terraform.
-
-2. **Deploy Infrastructure**:
+- **Deploy Infrastructure**:
    - Use Terraform to deploy and manage infrastructure as code.
+
 
 ### Folder Structure
 
