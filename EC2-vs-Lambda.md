@@ -37,6 +37,7 @@ https://calculator.aws/#/estimate?id=cd2b744fb321dcf905d069bb8100c10f1d3aea1a
 - Storage (EBS): \( \text{Approx. } 0.10 \text{ USD/GB/month} \) for a small volume.
 - **Total Estimated Monthly Cost:** \( 29.95 + \text{storage costs} \approx 30 \text{ USD} \)
 
+https://calculator.aws/#/estimate?id=1ad917ea943bbee9ecf678cb659fd7406646c447
 
 ## High Traffic 
 
