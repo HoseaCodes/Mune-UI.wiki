@@ -1,4 +1,10 @@
-## Architecture Overview
+### Architecture Overview
+
+1. **Frontend**: React.js for the user interface.
+2. **Authentication**: AWS Cognito for user authentication and authorization.
+3. **Backend**: AWS Lambda for serverless functions, AWS API Gateway for routing, and AWS DynamoDB for the database.
+4. **CI/CD**: Terraform for infrastructure as code, ensuring repeatable and consistent deployments.
+5. **Hosting**: 
 
 ### Tech Stack
 - **Frontend**: React.js, Tailwind CSS
