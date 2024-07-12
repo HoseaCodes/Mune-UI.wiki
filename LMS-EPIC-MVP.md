@@ -208,6 +208,35 @@ export default CourseForm;
 
 ## Detailed Architecture Diagram
 
+#### Diagram
+```plaintext
++-------------+      +-----------------------+      +---------------+
+|   Frontend  |<---> |  AWS API Gateway      |<---> |  AWS Lambda   |
+|   (React)   |      |  (RESTful APIs)       |      |  (Business    |
+|             |      +-----------------------+      |  Logic)       |
++-------------+               |                       +---------------+
+                              |
+                       +------+------+
+                       | DynamoDB     |
+                       | (Database)   |
+                       +--------------+
+                              |
+                       +------+------+
+                       | Cognito      |
+                       | (Auth)       |
+                       +--------------+
+                              |
+                       +------+------+
+                       | S3           |
+                       | (Storage)    |
+                       +--------------+
+                              |
+                       +------+------+
+                       | CloudFront   |
+                       | (CDN)        |
+                       +--------------+
+```
+
 1. **Frontend (React App)**
    - Dockerized React application hosted on AWS S3 (for static hosting) and served via AWS CloudFront (CDN).
 
