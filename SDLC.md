@@ -1,5 +1,5 @@
 
-## Software Development Life Cycle (SDLC) for Financial App Platform
+## Software Development Life Cycle (SDLC)
 
 ### 1. Initiation Phase
 
